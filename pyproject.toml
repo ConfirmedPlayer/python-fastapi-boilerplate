@@ -1,14 +1,24 @@
 [project]
-name = "python-project-boilerplate"
+name = "python-fastapi-boilerplate"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
-    "aiogram>=3.20.0.post0",
     "aiohttp[speedups]>=3.11.18",
+    "alembic>=1.16.5",
+    "bcrypt>=5.0.0",
+    "fastapi>=0.117.1",
+    "fastapi-pagination[sqlalchemy]>=0.14.1",
+    "fastapi-responses>=0.2.1",
+    "gunicorn>=23.0.0",
     "loguru>=0.7.3",
     "orjson>=3.10.16",
     "pydantic-settings>=2.9.1",
+    "pydantic[email]>=2.11.9",
+    "python-jose[cryptography]>=3.5.0",
+    "python-multipart>=0.0.20",
     "ruff>=0.12.5",
+    "sqlalchemy[postgresql-asyncpg]>=2.0.43",
+    "uvicorn[standard]>=0.37.0",
 ]

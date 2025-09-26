@@ -1,2 +1,2 @@
-# python-project-boilerplate
-Boilerplate for my Python projects.
+# python-fastapi-boilerplate
+FastAPI boilerplate for my Python projects.
